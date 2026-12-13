@@ -47,3 +47,4 @@ Rules:
 - A committed `graphify-out/graph.json` is rewritten whole on every build; a large diff in a PR is expected — do not flag it as churn.
 
 Install: `pipx install graphifyy` (CLI is `graphify`). Add the install line to the README "Contributing" section. `.graphifyignore` excludes `bin/`, `obj/`, `TestResults/`, `graphify-out/`; `graphify-out/` is also in `.gitignore`. Do not commit `graphify-out/`.
+
